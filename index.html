@@ -3157,3 +3157,7 @@ document.addEventListener("DOMContentLoaded",function(){
 </script>
 </body>
 </html>
+
+<script>function syncScriptTopic(){var s=document.getElementById('scriptPaste'),t=document.getElementById('topic');if(s&&t&&s.value.trim()){t.value=s.value.trim().replace(/\s+/g,' ').replace(/^in this video\s+(i\s+)?(explain|show|teach)?\s*/i,'').slice(0,90);}}document.addEventListener('input',function(e){if(e.target&&e.target.id==='scriptPaste')syncScriptTopic();});document.addEventListener('click',function(e){if(e.target&&e.target.id==='researchBtn')syncScriptTopic();},true);</script>
+<script>document.addEventListener('click',function(e){if(e.target&&e.target.id==='goBtn')syncScriptTopic();},true);</script>
+</script>
