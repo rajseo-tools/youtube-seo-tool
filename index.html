@@ -3155,7 +3155,8 @@ document.addEventListener("DOMContentLoaded",function(){
  });
 });
 </script>
-</body>
+<script>document.addEventListener("DOMContentLoaded",function(){var sp=document.getElementById("scriptPaste"),t=document.getElementById("topic");if(!sp||!t)return;function makeTopic(v){v=v.replace(/\[[^\]]*\]/g," ");var first=v.split(/[।.!?
+]/)[0]||v;["क्या आपको पता है","क्या आप जानते हैं","आपको पता है","रुको","देखो","did you know"].forEach(function(h){first=first.replace(new RegExp(h,"ig")," ")});first=first.replace(/एक नहीं/g," ").replace(/होते हैं|होता है|होती है|हैं|है/g," ").replace(/\s+/g," ").trim();return first.split(" ").slice(0,6).join(" ").slice(0,80)}sp.addEventListener("input",function(){t.value=makeTopic(sp.value)});});</script></body>
 </html>
 
 <script>function syncScriptTopic(){var s=document.getElementById('scriptPaste'),t=document.getElementById('topic');if(s&&t&&s.value.trim()){t.value=s.value.trim().replace(/\s+/g,' ').replace(/^in this video\s+(i\s+)?(explain|show|teach)?\s*/i,'').slice(0,90);}}document.addEventListener('input',function(e){if(e.target&&e.target.id==='scriptPaste')syncScriptTopic();});document.addEventListener('click',function(e){if(e.target&&e.target.id==='researchBtn')syncScriptTopic();},true);</script>
